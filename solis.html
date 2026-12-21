@@ -1,0 +1,993 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solis - Modern Everyday Goods</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/solis.css">
+  </head>
+  <body>
+
+    <div class="announcement-bar text-center py-2">
+      <p class="mb-0"> 
+        Complimentary carbon-neutral shipping on orders over $75 · Autumn 2026 Collection
+      </p>
+    </div>
+
+    <nav class="navbar navbar-expand-lg py-3 border-bottom border-light-subtle">
+      <div class="container">
+
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <span class="brand-icon"></span>
+          <span class="brand-text">Solis</span>
+        </a>
+
+      <button class="navbar-toggler" type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav" 
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+          <ul class="navbar-nav mx-auto gap-lg-4">
+
+            <li class="nav-item">
+              <a class="nav-link" href="#collections">Collections</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#shop">Shop All</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#craft">Our Craft</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#reviews">Reviews</a>
+            </li>
+
+          </ul>
+
+          <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+            <button class="btn btn-icon-circle" aria-label="Search">
+              <i class="bi bi-search"></i>
+            </button>
+
+            <button
+              class="btn btn-bag d-flex align-items-center gap-2"
+              id="bagBtn">
+            
+              <i class="bi bi-bag"></i>
+              <span>Bag</span>
+              <span class="bag-count" id="bagCount">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section py-5">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="edition-badge d-inline-block mb-3">
+              NEW RELEASE &nbsp;·&nbsp; EDITION 04
+            </span>
+
+            <h1 class="hero-title mb-4">
+              Quietly
+              <span class="fst-italic text-terracotta">crafted</span> objects
+              for everyday rituals.
+            </h1>
+
+            <p class="hero-subtitle mb-4">
+              Tactile desk tools, hand-thrown stoneware, and travel gear built
+              from anodized aluminum, kiln-fired ceramic, and waxed canvas.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-5">
+              <a href="#collections" class="btn btn-dark-pill">
+                Explore Collection <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+              <a href="#craft" class="btn btn-outline-pill"> Our Materials </a>
+            </div>
+
+            <div class="row pt-3 border-top border-secondary-subtle g-4">
+              <div class="col-4">
+                <h5 class="metric-value mb-1">4.9/5</h5>
+                <p class="metric-label mb-0">1,800+ verified reviews</p>
+              </div>
+              <div class="col-4">
+                <h5 class="metric-value mb-1">5-Year</h5>
+                <p class="metric-label mb-0">Hardware warranty</p>
+              </div>
+              <div class="col-4">
+                <h5 class="metric-value mb-1">100%</h5>
+                <p class="metric-label mb-0">Recyclable packaging</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-image-wrapper position-relative">
+              <img src="../images/studio desk image.jpg" alt="Studio desk setup"
+                class="img-fluid rounded-4 shadow-sm hero-img">
+
+              <div class="floating-product-card d-flex align-items-center gap-3"
+                id="addBundleCard"
+                title="Click to add bundle to bag"
+              >
+                <span class="status-dot"></span>
+                <div>
+                  <h6 class="mb-0 fw-semibold text-dark">Studio Desk Bundle</h6>
+                  <small class="text-muted">Ships in 24 hrs · Save $35</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+<section class="py-4">
+  <div class="container">
+    <div class="row g-3">
+
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card d-flex align-items-start gap-3 h-100">
+          <div class="feature-icon-box">
+            <i class="bi bi-truck"></i>
+          </div>
+
+          <div>
+            <h6 class="feature-title mb-1">Free Express Delivery</h6>
+
+            <p class="feature-desc mb-0">Carbon-neutral shipping over $75</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card d-flex align-items-start gap-3 h-100">
+          <div class="feature-icon-box">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <div>
+            <h6 class="feature-title mb-1">5-Year Guarantee</h6>
+            <p class="feature-desc mb-0">Repairable modular construction</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card d-flex align-items-start gap-3 h-100">
+          <div class="feature-icon-box">
+            <i class="bi bi-arrow-counterclockwise"></i>
+          </div>
+          <div>
+            <h6 class="feature-title mb-1">30-Day Home Trial</h6>
+            <p class="feature-desc mb-0">Zero-hassle returns & exchanges</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="feature-card d-flex align-items-start gap-3 h-100">
+          <div class="feature-icon-box">
+            <i class="bi bi-clock"></i>
+          </div>
+          <div>
+            <h6 class="feature-title mb-1">Small-Batch Crafted</h6>
+            <p class="feature-desc mb-0">
+              Individually inspected before dispatch
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="collections" class="py-5">
+  <div class="container">
+    <div
+      class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3">
+    
+      <div>
+        <span class="section-eyebrow d-block mb-2">CURATED WORLDS</span>
+        <h2 class="section-heading mb-0">Shop by Environment</h2>
+      </div>
+      <a href="#shop" class="btn btn-outline-pill">View Full Catalog</a>
+    </div>
+
+    <div id="productsGrid" class="row g-4">
+
+      <div class="col-md-4">
+        <a
+          href="#workspace"
+          class="environment-card d-block position-relative overflow-hidden rounded-4">
+        
+          <img
+            src="../images/keyboardworkspace.jpg"  alt="Workspace collection"
+            class="env-img">
+          
+          <div
+            class="env-overlay d-flex justify-content-between align-items-end p-4">
+          
+            <div>
+              <span class="env-tag d-block mb-1">01 · DESK & FOCUS</span>
+              <h4 class="env-title mb-0">Workspace</h4>
+            </div>
+            <span class="env-arrow-btn">&rarr;
+              <i class="bi bi-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a
+          href="#living"
+          class="environment-card d-block position-relative overflow-hidden rounded-4">
+        
+           <img src="../images/kiln ceramic carafe.jpg" alt="Living Collection"
+            class="env-img">
+
+            <div 
+                class="env-overlay d-flex justify-content-between align-items-end p-4">
+
+            <div>
+              <span class="env-tag d-block mb-1">02 · KITCHEN & SOUND</span>
+              <h4 class="env-title mb-0">Living</h4>
+            </div>
+            <span class="env-arrow-btn">&rarr;
+              <i class="bi bi-arrow-right"></i>
+            </span>
+
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+      <div class="col-md-4">
+        <a href="#daily-carry"
+          class="environment-card d-block position-relative overflow-hidden rounded-4">
+          <img src="../images/product-totebag.jpg" alt="Daily Carry"
+          class="env-img">
+          
+          <div class="env-overlay d-flex justify-content-between align-items-end p-4">
+
+            <div>
+               <span class="env-tag d-block mb-1">
+                03. TRANSIT & TRAVEL
+               </span>
+
+               <h4 class="env-title mb-0">Daily Carry</h4>
+            </div>
+            <span class="env-arrow-btn">&rarr;
+              <i class="bi bi-arrow-right"></i>
+            </span>
+
+          </div>
+        </a>
+        </div>
+
+     
+
+        <section id="shop" class="py-5">
+          <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3">
+              <div>
+                <span class="section-eyebrow d-block mb-2">SIGNATURE OBJECTS
+                </span>
+                <h2 class="section-heading mb-0">Featured Goods
+                </h2>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2" id="filterButtons">
+                <button class="btn filter-pill active" data-filter="all">
+                  All (6)
+                </button>
+                <button class="btn filter-pill" data-filter="workspace">
+                  Workspace
+                </button>
+                <button class="btn filter-pill" data-filter="living">
+                  Living
+                  </button>
+                <button class="btn filter-pill" data-filter="carry">
+                  Carry
+                </button>
+              </div>
+            </div>
+
+            <div class="row g-4" id="productGrid">
+              
+            <div class="col-12 col-md-6 col-lg-4 product-item"
+                data-category="workspace">
+
+              <div class="product-card h-100 d-flex flex-column">
+
+                <div class="product-img-box position-relative mb-3">
+                  <span class="product-badge badge-terracotta">BESTSELLER
+                  </span>
+
+                  <img src="../images/arcarchitecturallamp.jpg" alt="Arc Architectural Lamp"
+                      class="product-img">
+
+                  <button type="button"
+                     class="btn-quick-add"
+                      data-name="Arc Architectural Lamp"
+                      data-price="148">
+                      Quick Add — $148
+                  </button>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-1">
+
+                  <span class="product-cat">Workspace</span>
+
+                  <span class="product-rating">&#9733;
+                  <i class="bi bi-star-fill"></i> 4.9
+                  </span>
+                </div>
+                
+                <h5 class="product-name mb-2">Arc Architectural Lamp</h5>
+                <p class="product-desc mb-3">
+                Dimmable 2700K-4500K LED task light in brushed aluminum and
+                terracotta.
+                </p>
+                <div class="mt-auto pt-3 border-top border-light-subtle d-flex justify-content-between align-items-center">
+
+                  <span class="product-price">$148</span>
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="color-swatches d-flex align-items-center gap-1">
+
+                  <span class="swatch-dot active" style="background-color:saddlebrown;" title= "black"></span>
+                  <span class="swatch-dot" style="background-color: black;" title="black"></span>
+                  <span class="swatch-dot" style="background-color: silver;" title="Bead-Blasted Silver"></span>
+                        
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+            <div class="col-12 col-md-6 col-lg-4 product-item"
+                 data-category="workspace">
+
+              <div class="product-card h-100 d-flex flex-column">
+
+                 <div class="product-img-box position-relative mb-3">
+
+                   <span class="product-badge badge-terracotta">NEW
+                   </span>
+
+                  <img src="../images/k65 Tactile keyboard.jpg" 
+                      alt="K65 Tactile Keyboard"
+                      class="product-img">
+
+                  <button type="button" 
+                      class="btn-quick-add"
+                      data-name="K65 Tactile Keyboard"
+                      data-price="165">
+                      Quick Add- $165
+                  </button>
+                </div>
+
+      
+                <div class="d-flex justify-content-between align-items-center mb-1">
+
+                 <span class="product-cat">Workspace</span>
+
+                 <span class="product-rating">&#9733; 4.9</span>
+                </div>
+
+                <h5 class="product-name mb-2">K65 Tactile Keyboard</h5>
+
+                <p class="product-desc mb-3">
+                   Gasket-mounted 65% wireless mechanical keyboard with PBT
+                   keycaps.
+                </p>
+
+                <div class="mt-auto pt-3 border-top border-light-subtle d-flex justify-content-between align-items-center">
+
+                  <span class="product-price">$165 </span>
+                  <div class="d-flex align-items-center gap-2">
+                      <div class="color-swatches d-flex align-items-center gap-1">
+                        <span class="swatch-dot active" style="background-color: silver;" title="black"></span>
+                        <span class="swatch-dot" style="background-color: black;" title="black"></span>
+                        
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+                     
+
+          <div class="col-12 col-md-6 col-lg-4 product-item"
+                data-category="living">
+
+          <div class="product-card h-100 d-flex flex-column">
+
+        <div class="product-img-box position-relative mb-3">
+
+          <span class="product-badge badge-light">SMALL BATCH</span>
+
+          <img src="../images/kiln ceramic carafe.jpg" 
+              alt="Kiln ceramic carafe" 
+              class="product-img">
+
+          <button type="button" 
+            class="btn-quick-add"
+            data-name="Kiln Ceramic Carafe"
+            data-price="64">
+          Quick Add - $64
+        </button>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center mb-1">
+
+        <span class="product-cat">Living</span>
+
+        <span class="product-rating">&#9733;
+            <i class="bi bi-star-fill"></i> 4.8
+            </span>
+          </div>
+
+          <h5 class="product-name mb-2">Kiln Ceramic Carafe</h5>
+
+          <p class="product-desc mb-3">
+                    Hand-glazed stoneware dripper & 500ml server designed for
+                    clean extraction.
+                  </p>
+
+                  <div class="mt-auto pt-3 border-top border-light-subtle d-flex justify-content-between align-items-center">
+
+                    <span class="product-price">$64</span>
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="color-swatches d-flex align-items-center gap-1">
+                        <span class="swatch-dot active" style="background-color:silver;"title="black"></span>
+                        <span class="swatch-dot" style="background-color:dimgrey;" title="dimgrey"></span>
+                        
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+                
+             
+              <div class="col-12 col-md-6 col-lg-4 product-item" data-category="living">
+
+                <div class="product-card h-100 d-flex flex-column">
+
+                  <div class="product-img-box position-relative mb-3">
+
+                    <span class="product-badge badge-terracotta">TOP RATED
+                    </span>
+                    
+                    <img
+                      src="../images/monolithacousticspeaker.svg" alt="Monolith Acoustic Speaker"
+                      class="product-img">
+
+                    <button type="button"
+                    class="btn-quick-add"
+                    data-name="Monolith Acoustic Speaker"
+                    data-price="190">
+                    Quick Add - $190
+                  </button>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="product-cat">Living</span>
+                  <span class="product-rating">&#9733;
+                  <i class="bi bi-star-fill"></i> 5.0</span>
+                </div>
+                    
+                <h5 class="product-name mb-2">Monolith Acoustic Speaker</h5>
+                <p class="product-desc mb-3">
+              360° room-filling sound in bead-blasted aluminium with 24-hour battery life.
+              </p>
+
+              <div class="mt-auto pt-3 border-top border-light-subtle d-flex justify-content-between align-items-center">
+                 <span class="product-price">$190</span>
+                 <div class="d-flex align-items-center gap-2">
+                   <div class="color-swatches d-flex align-items-center gap-1">
+                     <span class="swatch-dot active" style="background-color: #232321;" title="Matte Charcoal"></span>
+                     <span class="swatch-dot" style="background-color: #B8B5AD;" title="Bead-Blasted Silver"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    
+   
+
+        <div class="col-12 col-md-6 col-lg-4 product-item" data-category="carry">
+
+           <div class="product-card h-100 d-flex flex-column">
+
+              <div class="product-img-box position-relative mb-3">
+
+                <img src="../images/product-totebag.jpg"
+                    alt="Field Waxed Tote"
+                    class="product-img">
+      
+                <button type="button"
+                   class="btn-quick-add"
+                   data-name="Field Waxed Tote"
+                   data-price="128">
+                  Quick Add — $128
+                </button>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center mb-1">
+
+                 <span class="product-cat">Carry</span>
+                 <span class="product-rating">&#9733; 
+                 <i class="bi bi-star-fill"></i>4.9
+                 </span>
+              </div>
+
+              <h5 class="product-name mb-2">Field Waxed Tote
+              </h5>
+
+              <p class="product-desc mb-3">
+                 Weather-resistant 18oz Scottish waxed canvas with padded 16" laptop sleeve.
+              </p>
+
+              <div class="mt-auto pt-3 border-top border-light-subtle d-flex justify-content-between align-items-center">
+
+                <span class="product-price">$128</span>
+
+                <div class="color-swatches d-flex align-items-center gap-1">
+
+                  <span class="swatch-dot active" style="background-color: #4f4c43;" title="Field Olive">
+                  </span>
+
+                  <span class="swatch-dot" style="background-color: #8c5a3c;" title="Saddle Brown">
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+               
+
+        
+          <div class="col-12 col-md-6 col-lg-4 product-item" data-category="carry">
+
+            <div class="product-card h-100 d-flex flex-column">
+
+              <div class="product-img-box position-relative mb-3">
+
+                <span class="product-badge badge-light">ESSENTIAL
+
+                </span>
+
+                <img src="../images/nomadceramictumbler.jpg"
+                 
+                    alt="Nomad Ceramic Tumbler" 
+                    class="product-img">
+                <button type="button"
+                    class="btn-quick-add"
+                    data-name="Nomad Ceramic Tumbler"
+                    data-price="$38">
+                </button>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center mb-1">
+
+                <span class="product-cat">Carry</span>
+
+                <span class="product-rating">&#9733;<i class="bi bi-star-fill"></i> 4.8
+                </span>
+
+              </div>
+
+              <h5 class="product-name mb-2">Nomad Ceramic Tumbler
+              </h5>
+
+              <p class="product-desc mb-3">Double-wall vacuum steel with internal ceramic coating for zero metallic taste.
+
+              </p>
+
+              <div class="mt-auto pt-3 border-top border-light-subtle d-flex justify-content-between align-items-center">
+                <span class="product-price">$38
+                </span>
+              
+           
+           
+                <div class="d-flex align-items-center gap-2">
+                
+                  <div class="color-swatches d-flex align-items-center gap-1">
+
+                    <span class="swatch-dot active" style="background-color: #E6E2D8;" title="Warm Sand"
+                          aria-label="Warm Sand">
+                    </span>
+                    <span class="swatch-dot" style="background-color: #142B22;" title="Forest Green" 
+                          aria-label="Forest Green">
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+            
+
+
+                <section id="craft" class="py-5">
+                <div class="container">
+                <div class="philosophy-card p-4 p-lg-5">
+
+                <div class="row align-items-center g-5">
+                    
+                    
+                <div class="col-lg-6">
+
+                <span class="philosophy-eyebrow d-block mb-3">MATERIAL PHILOSOPHY
+                </span>
+                        
+                <h2 class="philosophy-title mb-4">
+                      Designed to age with grace, never replaced lightly.
+                </h2>
+                        
+                <p class="philosophy-subtitle mb-4">
+                    Every SOLIS object begins with honest materials—anodized aerospace aluminum, vegetable-tanned leather, and mineral clay glazes—engineered for quiet longevity on your desk and in your home.
+                </p>
+
+                        
+                <div class="row g-3 mb-4">
+
+                <div class="col-sm-6">
+
+                <div class="philosophy-subcard h-100">
+
+                <h6 class="subcard-title mb-2">Zero Planned Obsolescence</h6>
+
+                <p class="subcard-desc mb-0">Modular switches, replaceable batteries, and standardized fasteners.</p>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+
+              <div class="philosophy-subcard h-100">
+
+              <h6 class="subcard-title mb-2">Climate-Neutral Transit</h6>
+
+              <p class="subcard-desc mb-0">100% molded pulp & FSC-certified paper packaging.</p>
+
+            </div>
+          </div>
+
+      </div>
+
+                        
+          <a href="#shop" class="btn btn-white-pill">
+                            Shop Permanent Collection
+                        </a>
+
+                    </div>
+
+                    
+                    <div class="col-lg-6">
+
+                        <div class="philosophy-img-wrapper">
+
+                            <img src="../images/lampbackgroundimage.jpg"
+                                  
+                                 alt="Arc Architectural Desk Lamp on Stone Pedestal"
+                                 class="img-fluid rounded-4 philosophy-img">
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-5">
+
+        <div class="container">
+
+            <span class="section-eyebrow d-block mb-2">COMMUNITY NOTES
+
+            </span>
+
+            <h2 class="section-heading mb-4">Loved by Designers & Makers
+           </h2>
+
+            <div class="row g-4">
+                
+                
+                <div class="col-md-4">
+
+                    <div class="review-card h-100 d-flex flex-column justify-content-between">
+
+                        <div>
+
+                            <div class="review-stars mb-3">
+
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+
+                            </div>
+
+                            <p class="review-quote mb-4">
+                                "The Arc Lamp transformed my late-night studio sessions. The warm dimming dial feels like analog camera hardware."
+                            </p>
+
+                        </div>
+
+                        <p class="review-author mb-0">
+                            <strong>Elena R.</strong> 
+                            <span class="text-muted">— Industrial Designer
+                            </span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+                
+                <div class="col-md-4">
+
+                    <div class="review-card h-100 d-flex flex-column justify-content-between">
+
+                        <div>
+
+                            <div class="review-stars mb-3">
+
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+
+                            </div>
+
+                            <p class="review-quote mb-4">
+                                "Typing on the K65 feels effortless and deeply satisfying. Clean enough for a minimalist desk without sacrificing battery."
+                            </p>
+
+                        </div>
+
+                        <p class="review-author mb-0">
+
+                            <strong>Marcus T.</strong>
+
+                            <span class="text-muted">— Software Architect
+
+                            </span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                
+                <div class="col-md-4">
+
+                    <div class="review-card h-100 d-flex flex-column justify-content-between">
+
+                        <div>
+
+                            <div class="review-stars mb-3">
+
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+
+                            </div>
+
+                            <p class="review-quote mb-4">
+                              "The Field Tote holds my 16-inch laptop, camera, and water bottle while still standing upright beside my chair."
+                            </p>
+
+                        </div>
+
+                        <p class="review-author mb-0">
+
+                            <strong>Priya N.</strong>
+
+                            <span class="text-muted">— Creative Director
+
+                            </span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+              
+              </div>
+              </div>
+              </div>
+              </section>
+
+
+
+            
+    <section class="py-4 mb-5">
+
+        <div class="container">
+
+            <div class="dispatch-card p-4 p-lg-5">
+
+                <div class="row align-items-center g-4">
+                    
+                    
+                    <div class="col-lg-6">
+
+                        <span class="section-eyebrow d-block mb-2">STUDIO DISPATCH
+                        </span>
+
+                        <h2 class="dispatch-title mb-2">Early access to small-batch drops.
+                        </h2>
+
+                        <p class="dispatch-subtitle mb-0">
+                            Receive quiet notes on new releases and 10% off your first order. No spam, ever.
+                        </p>
+
+                    </div>
+
+                    
+                    <div class="col-lg-6">
+
+                        <form id="newsletterForm" class="d-flex flex-column flex-sm-row gap-2 justify-content-lg-end">
+
+                            <input type="email" 
+                                   id="newsletterEmail" 
+                                   class="form-control dispatch-input" 
+                                   placeholder="you@example.com" 
+                                   required>
+
+                            <button type="submit" class="btn-dark-pill">Subscribe
+
+                            </button>
+                          </form>
+                      </div>
+
+                        <small id="newsletterMsg" class="d-block text-lg-end mt-2 text-success fw-medium">
+                        </small>
+
+                    </div>
+
+                </div>
+              </div>
+            </div>
+          </section>
+
+                
+
+                    
+     <footer class="site-footer pt-5 pb-4 mt-5">
+
+        <div class="container">
+
+            <div class="row g-4 pb-4">
+                
+                
+                <div class="col-lg-5 col-md-12">
+                  <div class="d-flex align-items-center gap-2 mb-3">
+                    <span class="footer-brand-icon"></span>
+                    <span class="footer-brand-text">SOLIS</span>
+                  </div>
+                  <p class="footer-desc mb-0">
+                        Tactile workspace, living, and carry goods engineered for calm daily routines. Static HTML/CSS storefront ready for GitHub Pages.
+                  </p>
+                </div>
+
+                
+
+                
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h6 class="footer-heading mb-3">SHOP</h6>
+
+                    <ul class="list-unstyled footer-links mb-0">
+
+                        <li><a href="#">All Products</a></li>
+
+                        <li><a href="#">Workspace</a></li>
+
+                        <li><a href="#">Living & Audio</a></li>
+
+                        <li><a href="#">Daily Carry</a></li>
+
+                    </ul>
+
+                  </div>
+
+                </div>
+                
+
+                
+                <div class="col-lg-2 col-md-4 col-6">
+                    <h6 class="footer-heading mb-3">STUDIO</h6>
+                    <ul class="list-unstyled footer-links mb-0">
+                        <li><a href="#">Material Philosophy</a></li>
+                        <li><a href="#">Customer Stories</a></li>
+                        <li><a href="#">5-Year Warranty</a></li>
+                        <li><a href="#">Sustainability Report</a></li>
+                    </ul>
+                  </div>
+
+                
+                <div class="col-lg-3 col-md-4 col-12">
+                    <h6 class="footer-heading mb-3">SUPPORT</h6>
+
+                    <ul class="list-unstyled footer-links mb-0">
+                        <li><a href="#">Shipping &amp; Returns</a></li>
+
+                        <li><a href="#">Track Your Order</a></li>
+
+                        <li><a href="#">Care Guide</a></li>
+
+                        <li><a href="mailto:hello@solisgoods.example">hello@solisgoods.example
+                      </ul>
+                    </div>
+                  </div>
+    
+
+                    
+                 <div class="footer-bottom pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+
+                <p class="mb-0">
+
+                     &copy; 2026 Solis Studio. All rights reserved.</span>
+                </p>
+
+              <p class="mb-0">
+                  Ready for GitHub Pages Hosting
+              </p>
+
+          </div>
+
+      </div>
+    </footer>
+  
+     
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="./solis.js"></script>
+
+    </body>
+    </html>
